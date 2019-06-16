@@ -11,3 +11,6 @@ Shadowsocks搭建，转自秋水前辈：
 `# ./shadowsocks-all.sh 2>&1 | tee shadowsocks-all.log`
 
 执行命令后，会提示输入源码语言，密码、端口、及加密方式等（本文端口8989；源码选择的是go语言；加密方式我这里选择aes-256-cfb；）。
+
+出现下图代码块，证明安装成功：
+![Shadowsocks安装成功](https://s2.ax1x.com/2019/06/16/VTFhwV.png)
