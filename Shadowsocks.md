@@ -1,4 +1,4 @@
-Shadowsocks搭建，转自秋水前辈：
+Shadowsocks搭建，转自秋水前辈，一共三条命令：
 
 # Root登录三条命令：
 ## 第一条命令
